@@ -10,6 +10,7 @@ import { LANGUAGES, LanguageCode } from './languages.js';
 import { uuidv5 } from './uuid.js';
 import { GENERATOR_STRING } from './version.js';
 import { validateVersion, VersionMismatchError } from './migrations.js';
+import { loadTranscripts, transcriptUrl, type TranscriptCatalog } from './transcripts.js';
 import {
   assignSessionSlots,
   getSlotStartUtc,
@@ -87,6 +88,8 @@ interface RssGeneratorOptions {
   imageOverrides?: ImageOverrides;
   /** Path to the overrides file for generateAndSaveFeed (default: config/). */
   imageOverridesPath?: string;
+  /** Verified caption files, keyed by feed language and episode GUID. */
+  transcripts?: TranscriptCatalog;
 }
 
 /**
@@ -203,6 +206,7 @@ function generateTalkItem(
   talk: Talk,
   slot: number,
   pubDate: Date,
+  transcriptTag: string,
 ): string {
   if (!talk.audio?.url) return '';
 
@@ -234,7 +238,7 @@ function generateTalkItem(
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:season>${seasonNumber(conference)}</itunes:season>
       <itunes:episode>${talkEpisodeNumber(talk, slot)}</itunes:episode>
-      <link>${escapeXml(talk.url)}</link>${itemImageTag}
+      <link>${escapeXml(talk.url)}</link>${itemImageTag}${transcriptTag}
     </item>`;
 }
 
@@ -246,6 +250,7 @@ function generateSessionItem(
   session: Session,
   slot: number,
   pubDate: Date,
+  transcriptTag: string,
 ): string {
   if (!session.audio?.url) return '';
 
@@ -274,7 +279,7 @@ function generateSessionItem(
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:season>${seasonNumber(conference)}</itunes:season>
       <itunes:episode>${sessionEpisodeNumber(slot)}</itunes:episode>
-      <link>${escapeXml(session.url)}</link>${itemImageTag}
+      <link>${escapeXml(session.url)}</link>${itemImageTag}${transcriptTag}
     </item>`;
 }
 
@@ -363,6 +368,18 @@ export function generateRssFeed(
   // Because sessions are scheduled at distinct UTC hours, and talks within a
   // session each get a unique +60 s offset, every pubDate in the feed is unique.
   const items: string[] = [];
+  const captionsFor = (conf: Conference, session: Session, talk?: Talk): string => {
+    const url = transcriptUrl(
+      opts.transcripts ?? {},
+      config.language,
+      generateGuid(conf, session, talk),
+      (talk ?? session).audio?.url,
+      opts.feedBaseUrl,
+    );
+    return url
+      ? `\n      <podcast:transcript url="${escapeXml(url)}" type="text/vtt" language="${config.language}" rel="captions"/>`
+      : '';
+  };
 
   for (const confOutput of sortedConferences) {
     const conf = confOutput.conference;
@@ -389,7 +406,16 @@ export function generateRssFeed(
             // Each talk's pubDate = sessionStart + (order × 60 s).
             // Order is 1-based, so talk 1 → +60 s, talk 2 → +120 s, etc.
             const talkDate = new Date(sessionStart.getTime() + talk.order * 60 * 1000);
-            items.push(generateTalkItem(conf, session, talk, slot, talkDate));
+            items.push(
+              generateTalkItem(
+                conf,
+                session,
+                talk,
+                slot,
+                talkDate,
+                captionsFor(conf, session, talk),
+              ),
+            );
           }
         }
       }
@@ -398,7 +424,9 @@ export function generateRssFeed(
       // than) any individual talk from this session when emitted in order.
       // The session item uses sessionStart with no additional offset.
       if (opts.includeSessions && session.audio?.url) {
-        items.push(generateSessionItem(conf, session, slot, sessionStart));
+        items.push(
+          generateSessionItem(conf, session, slot, sessionStart, captionsFor(conf, session)),
+        );
       }
     }
   }
@@ -504,11 +532,15 @@ export async function generateAndSaveFeed(
   const conferences = await loadConferences(outputDir, language);
   const imageOverrides =
     options?.imageOverrides ?? (await loadImageOverrides(options?.imageOverridesPath));
+  const transcripts =
+    options?.transcripts ??
+    (await loadTranscripts(path.join(path.dirname(feedPath), 'transcripts')));
   // Name the file actually written in the self link, so an alias such as
   // any feed published under another file name names itself (gc_podcast-bf8).
   const feed = generateRssFeed(conferences, {
     ...options,
     imageOverrides,
+    transcripts,
     feedFile: options?.feedFile ?? path.basename(feedPath),
   });
   await fs.writeFile(feedPath, feed, 'utf-8');
