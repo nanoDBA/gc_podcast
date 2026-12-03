@@ -10,8 +10,8 @@
     <link>https://www.churchofjesuschrist.org/study/general-conference</link>
     <language>es</language>
     <copyright>© 2026 by Intellectual Reserve, Inc. All rights reserved.</copyright>
-    <lastBuildDate>Sun, 15 Nov 2026 18:35:26 GMT</lastBuildDate>
-    <generator>gc-podcast-scraper/1.8.0</generator>
+    <lastBuildDate>Thu, 03 Dec 2026 16:52:19 GMT</lastBuildDate>
+    <generator>gc-podcast-scraper/1.9.0</generator>
     <atom:link href="https://nanoDBA.github.io/gc_podcast/audio-es.xml" rel="self" type="application/rss+xml"/>
     <podcast:guid>bd280f81-486c-5076-83ba-f7ce644b0fb7</podcast:guid>
 
@@ -150,6 +150,7 @@
       <itunes:episode>53</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/53villanueva?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/3zyl2ksn9gbshhmtabj6472elzz2winljtx48gdo/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-sunday-afternoon-session-53villanueva.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -234,6 +235,7 @@
       <itunes:episode>48</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/48schmeil?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/k9qbme2qqz1uzrgao8qehp919d4umyxdv227akih/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-sunday-morning-session-48schmeil.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -336,6 +338,7 @@
       <itunes:episode>42</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/42chibota?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/8wsfwjir5ivfsrk9afhmqnfon6mdm5754j5fpib5/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-sunday-morning-session-42chibota.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -369,6 +372,7 @@
       <itunes:season>202610</itunes:season>
       <itunes:episode>400</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/sunday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-sunday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -386,6 +390,7 @@
       <itunes:episode>210</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/210rasband?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/d5mdahkbt9iy43lzgyw8zrg7bk3kd4p9nnwja01w/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-210rasband.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -403,6 +408,7 @@
       <itunes:episode>29</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/29eyring?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/v9kudwog41uz4ch7kxw6ej1opr0sc2s3vzt2924s/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-29eyring.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -420,6 +426,7 @@
       <itunes:episode>28</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/28dunn?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/cdmu12k5jwzuwxx9ajxhz7ny0tirizapif5ko2a5/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-28dunn.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -437,6 +444,7 @@
       <itunes:episode>27</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/27kearon?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/uyqg7hvi75v79i7hi5qghe6dhjskbdfwtifs1je6/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-27kearon.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -454,6 +462,7 @@
       <itunes:episode>26</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/26fale?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/7q9t0rzx9w6erzf41tkgqtuo4orcovg4qi0ownk6/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-26fale.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -471,6 +480,7 @@
       <itunes:episode>25</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/25morgan?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/hn62u1moi9geao7fl4v38p3ooddw4rhuc58o5yst/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-25morgan.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -488,6 +498,7 @@
       <itunes:episode>24</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/24giuffra?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/sgsp8cjbqc4adurwslvkq4eso6zkojluq4j8vi8n/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-24giuffra.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -505,6 +516,7 @@
       <itunes:episode>23</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/23chigbundu?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/k0ow80lg6obbx3jp5g3wrz8g7wz0uti57b32chna/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-23chigbundu.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -522,6 +534,7 @@
       <itunes:episode>22</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/22farnes?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/9dst95tzo4w0ue6zg802noyeo4ag83bigiisz0pw/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-22farnes.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -539,6 +552,7 @@
       <itunes:episode>21</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/21renlund?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/jpqrdgvpp99wnllcsylkjl3hqw0z5dovsgmg0gf9/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-21renlund.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -555,6 +569,7 @@
       <itunes:season>202610</itunes:season>
       <itunes:episode>200</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/saturday-afternoon-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-afternoon-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -572,6 +587,7 @@
       <itunes:episode>19</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/19christofferson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/txqeomq62nwbwudau19xvj4bblfatemcb6433p66/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-19christofferson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -589,6 +605,7 @@
       <itunes:episode>18</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/18douglas?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/yb9qix9s44drj24o1kndtnhj8qj2my6iat3bic70/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-18douglas.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -623,6 +640,7 @@
       <itunes:episode>16</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/16hathaway?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/tgu0r3t7mwn4fy435cq0iicnz47i0bb7uemwt2wd/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-16hathaway.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -640,6 +658,7 @@
       <itunes:episode>15</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/15sikahema?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/trzqnkoyl8a04dfddcuf7sfsrl3czinc8rfq7d9k/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-15sikahema.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -657,6 +676,7 @@
       <itunes:episode>14</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/14causse?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/5a3ecwy7trqugcedjaymukrws2b45brymd54uygp/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-14causse.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -674,6 +694,7 @@
       <itunes:episode>13</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/13runia?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/cbus7866njtxoro6ew13u8nl8ptwndfj79p36aqr/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-13runia.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -691,6 +712,7 @@
       <itunes:episode>12</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/12gong?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/dyyxwat4y9llj75szsedz1jfp94dvfkt25ll03j7/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-12gong.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -708,6 +730,7 @@
       <itunes:episode>11</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/11christofferson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/qzmmrmgzqnlqm6tbtx1nvx1ysr8rqgyi7luo9yf3/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-11christofferson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -724,6 +747,7 @@
       <itunes:season>202610</itunes:season>
       <itunes:episode>100</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/10/saturday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-10-saturday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -741,6 +765,7 @@
       <itunes:episode>59</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/59oaks?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/75oyrny2cw3zko3pvfxm6hlapg5e29nljs7uiew7/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-59oaks.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -758,6 +783,7 @@
       <itunes:episode>58</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/58gong?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/eaatubntp206iwnupdvtpqs9e9320s3f9zlshc0t/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-58gong.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -775,6 +801,7 @@
       <itunes:episode>57</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/57wakolo?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/76fijcyeqv4qixgr4hrh6tnf3rk7l2jlnjj19tb0/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-57wakolo.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -792,6 +819,7 @@
       <itunes:episode>56</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/56cook?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/rt8bdb264fmf2d2yatr13p5z9enzs6gkl1yzedng/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-56cook.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -809,6 +837,7 @@
       <itunes:episode>55</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/55andersen?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/927lkm4ne7lsq5fcz35skzls2twyozogz21mqm1w/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-55andersen.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -826,6 +855,7 @@
       <itunes:episode>54</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/54porter?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/cgkpdffa2eoqnwn5zp07g1hu8rdkceard64ewghj/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-54porter.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -843,6 +873,7 @@
       <itunes:episode>53</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/53hall?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/k9isuaoeee0fedf2zilx4g68pjm1aqj9m66blkzf/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-53hall.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -860,6 +891,7 @@
       <itunes:episode>52</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/52wong?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/95muj48egmb0jjlqvlc1wtgyq8dqh91i4lygt6gu/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-52wong.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -877,6 +909,7 @@
       <itunes:episode>51</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/51christofferson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/wbxbxpfo4o1gx9hx7jmu9fe6im809oz87b00fk3f/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-51christofferson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -893,6 +926,7 @@
       <itunes:season>202604</itunes:season>
       <itunes:episode>500</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/sunday-afternoon-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-afternoon-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -910,6 +944,7 @@
       <itunes:episode>49</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/49oaks?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/zomba0e1oove1nvezn7lsb9l6hgfxkxbgnx2xbsa/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-49oaks.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -927,6 +962,7 @@
       <itunes:episode>48</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/48walker?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/kyixqx93kbk4wzcis7wh5ksdnnesr5w0zkl5ykzj/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-48walker.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -944,6 +980,7 @@
       <itunes:episode>47</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/47mutombo?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/londltgjdry709r2cr7satoqwl5srrewtys64ahe/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-47mutombo.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -961,6 +998,7 @@
       <itunes:episode>46</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/46renlund?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/jb5uzfe7pvy1z9z4205qd5xcyenfswz0aum0iz95/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-46renlund.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -978,6 +1016,7 @@
       <itunes:episode>45</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/45rasband?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/eh9rufgf90el7s0s7kec3mgx3sf1prcazte5wbvz/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-45rasband.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -995,6 +1034,7 @@
       <itunes:episode>44</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/44rowe?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/zpn53xdxlezatnixmtl4h5kcy56f6yo7hwq4cdio/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-44rowe.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1012,6 +1052,7 @@
       <itunes:episode>43</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/43larreal?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/1n0y9vuswwuo7svar9y85e3fjh2bocxytf7erms1/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-43larreal.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1029,6 +1070,7 @@
       <itunes:episode>42</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/42freeman?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/qhemwyu8ehx1ujciyb9b8sk3xjqt6re45uylvymz/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-42freeman.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1046,6 +1088,7 @@
       <itunes:episode>41</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/41uchtdorf?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/tx9vqk3zs2eoylb8q1lnazdbg5uol5lzih4e4yfl/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-41uchtdorf.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1062,6 +1105,7 @@
       <itunes:season>202604</itunes:season>
       <itunes:episode>400</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/sunday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-sunday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1079,6 +1123,7 @@
       <itunes:episode>210</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/210soares?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/m1ochv2jv1251c0asnt4c8oc6nw1hchbs1qiz8xd/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-210soares.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1096,6 +1141,7 @@
       <itunes:episode>29</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/29matswagothata?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/simzeu8kaytlkrz9v4u3pz63rhw09ajcquuenc8e/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-29matswagothata.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1113,6 +1159,7 @@
       <itunes:episode>28</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/28holmes?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/8kxhbafstla1u6vilocg3rgkn1nmf613yjxl3eg2/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-28holmes.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1130,6 +1177,7 @@
       <itunes:episode>27</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/27causse?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/oj5yyiglixvzren591kjnk7usz9jt6ovstl9jdww/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-27causse.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1147,6 +1195,7 @@
       <itunes:episode>26</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/26wunderli?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/7nk7lbkcd7lazs3w6ltjoo8jh8u63xdtduxke4dx/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-26wunderli.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1164,6 +1213,7 @@
       <itunes:episode>25</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/25wu?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/uscw724r8zqekmjr7ost6ryniu91bijxyd8tt5ml/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-25wu.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1181,6 +1231,7 @@
       <itunes:episode>24</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/24ortega?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/sesoks1mgm4a8vgo42nfp8snd94bq243rn5h847y/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-24ortega.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1198,6 +1249,7 @@
       <itunes:episode>23</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/23stevenson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/tlg0niclvq5p4t0vl97dz4wtqoa8ev2qv2w0gkxy/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-23stevenson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1248,6 +1300,7 @@
       <itunes:season>202604</itunes:season>
       <itunes:episode>200</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/saturday-afternoon-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-afternoon-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1265,6 +1318,7 @@
       <itunes:episode>19</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/19eyring?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/4kn8jwxcclgtvtatkug9j7n13gde8s1289ztxasj/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-19eyring.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1282,6 +1336,7 @@
       <itunes:episode>18</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/18becerra?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/vhim4s8mgfwn4545eb0ocmrzqypgqr4diifdgxvz/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-18becerra.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1299,6 +1354,7 @@
       <itunes:episode>17</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/17teh?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/srs63hh3q0vztdywcb3gvbsuyadw5c88y9ktquvr/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-17teh.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1316,6 +1372,7 @@
       <itunes:episode>16</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/16bednar?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/ibjynpzh92ctp5jb5d52w0litgecjiwn56afk26y/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-16bednar.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1333,6 +1390,7 @@
       <itunes:episode>15</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/15gilbert?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/kuukt6mdqdzjd6fgmcwng1ozledfy60s83ba9rfb/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-15gilbert.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1367,6 +1425,7 @@
       <itunes:episode>13</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/13kearon?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/1yhzl9w6fcm7at7lutnmp4dq29bupz35kxne4fwu/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-13kearon.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1401,6 +1460,7 @@
       <itunes:episode>11</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/11oaks?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/7di4rmbr3hvv44bdpgjvnnrxia7wajz5jbuqr7c3/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-11oaks.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1417,6 +1477,7 @@
       <itunes:season>202604</itunes:season>
       <itunes:episode>100</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2026/04/saturday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2026-4-saturday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1434,6 +1495,7 @@
       <itunes:episode>58</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/58oaks?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/z7rdiziwqnh9jy6pmbpymit75dv08f30ceu9eulg/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-58oaks.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1451,6 +1513,7 @@
       <itunes:episode>57</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/57farias?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/mn9i6nuomce30xz268zasz8vs8un8b2k50trmhgv/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-57farias.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1468,6 +1531,7 @@
       <itunes:episode>56</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/56amos?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/20acd0w0yl4a837poswr3it5h4ysa5tqhrym2mw0/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-56amos.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1485,6 +1549,7 @@
       <itunes:episode>55</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/55renlund?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/xtjhfoiqxs0cjnbgj4ky735u55n2bzgj5xphuokn/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-55renlund.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1502,6 +1567,7 @@
       <itunes:episode>54</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/54godoy?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/16ztewfviovqltbye89jlmt0e2mglvgkczfm4j7b/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-54godoy.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1519,6 +1585,7 @@
       <itunes:episode>53</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/53holland?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/t7l7kjwub4kpwj2hto4w8qga2cpnyhge0uos5e4w/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-53holland.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1536,6 +1603,7 @@
       <itunes:episode>52</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/52cuvelier?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/etftfrmx47avlmnjl52stutyz1420xdd7ibd6koa/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-52cuvelier.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1553,6 +1621,7 @@
       <itunes:episode>51</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/51bednar?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/4yjfavehvsxcb0pqgz29nrf7n0au0epml9rskt2y/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-51bednar.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1569,6 +1638,7 @@
       <itunes:season>202510</itunes:season>
       <itunes:episode>500</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/sunday-afternoon-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-afternoon-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1586,6 +1656,7 @@
       <itunes:episode>47</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/47eyring?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/dx2ek69ip0e4x4r8nuhhxoydjxyn4c8kdpw4cp1y/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-47eyring.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1603,6 +1674,7 @@
       <itunes:episode>46</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/46spannaus?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/kjs6522dh4ne0w1eh4wd7nahvahzmbo2gnwg2z1j/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-46spannaus.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1620,6 +1692,7 @@
       <itunes:episode>45</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/45christofferson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/4t19hdima1krupx3tac3qjn8mxqlq0q5rq5dk0bb/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-45christofferson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1637,6 +1710,7 @@
       <itunes:episode>44</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/44johnson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/la40n52tgwv61b2wson73z5vy6h5g7wa36sb3xmj/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-44johnson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1654,6 +1728,7 @@
       <itunes:episode>43</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/43soares?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/yrxdvushzjadnnamza87adgwwmbifgtveml1lfn2/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-43soares.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1671,6 +1746,7 @@
       <itunes:episode>42</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/42evanson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/c98d03wv2p93b8o3uc8t92jcgxszui5rxulu6l83/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-42evanson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1688,6 +1764,7 @@
       <itunes:episode>41</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/41holland?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/rus5xa3w95j8uuq4yozwg2hk7i7vabr6txxymd6q/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-41holland.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1704,6 +1781,7 @@
       <itunes:season>202510</itunes:season>
       <itunes:episode>400</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/sunday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-sunday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1721,6 +1799,7 @@
       <itunes:episode>35</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/35andersen?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/dbuahig7d9mp2eyt4ym5r5v6huxzljmnhb2j32ox/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-evening-session-35andersen.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1738,6 +1817,7 @@
       <itunes:episode>34</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/34jackson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/tm1blwjf8y69wfdvwl1nowpsh11znqqdi8zcc89q/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-evening-session-34jackson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1755,6 +1835,7 @@
       <itunes:episode>33</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/33barlow?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/ms2doag6b2agggzpkce9tfsas49fxb9asqi92wre/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-evening-session-33barlow.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1772,6 +1853,7 @@
       <itunes:episode>32</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/32dennis?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/nhteus5ug4sc9nzz5aowab6qgmwkvm0ip7q7n814/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-evening-session-32dennis.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1789,6 +1871,7 @@
       <itunes:episode>31</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/31kearon?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/wuniha7eo576f1c6gq9q8goivifurpz4p9uu0kwn/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-evening-session-31kearon.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1822,6 +1905,7 @@
       <itunes:episode>27</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/27cook?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/icqm02179z2g4z4lvddkbwpsyk17w4xb0hk7sn27/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-afternoon-session-27cook.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1839,6 +1923,7 @@
       <itunes:episode>26</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/26cziesla?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/q760ppctkrsjukd71zw4mn8kf9kkcn5zmfgpmzye/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-afternoon-session-26cziesla.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1856,6 +1941,7 @@
       <itunes:episode>25</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/25gong?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/erq8kg104bmpm6x48jnas9vor9tth26wbf0s48o1/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-afternoon-session-25gong.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1873,6 +1959,7 @@
       <itunes:episode>24</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/24brown?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/vvh7sohevnhipj1rfefre5w57l5i0zqrfdj0io62/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-afternoon-session-24brown.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1890,6 +1977,7 @@
       <itunes:episode>23</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/23jaggi?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/py2ewsly893dbufulfhlc2mlvnzmbaksct3pp9a9/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-afternoon-session-23jaggi.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1907,6 +1995,7 @@
       <itunes:episode>22</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/22webb?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/pyn0ph75j1773hb8cp02zkwsyq1e62di2x58qyl1/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-afternoon-session-22webb.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1924,6 +2013,7 @@
       <itunes:episode>21</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/21rasband?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/es6d8ewsclcxs9jsvz3o6ynarw0uyeuec1b3gq4q/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-afternoon-session-21rasband.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1957,6 +2047,7 @@
       <itunes:episode>16</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/16uchtdorf?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/dmdzcwmddsglo84nyidhae7claoh0k8olkklq9ko/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-16uchtdorf.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1974,6 +2065,7 @@
       <itunes:episode>17</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/17johnson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/opwyjua2y06mdura338e3kyz3pu8skd1yxt06zpq/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-17johnson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -1991,6 +2083,7 @@
       <itunes:episode>15</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/15eyre?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/d8a0kayll5d460knnavecy673hji1j6dyweumqqd/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-15eyre.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2008,6 +2101,7 @@
       <itunes:episode>14</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/14barcellos?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/ke2usefwbm8d9ul1461cb9z7dp2tz0zk4cdt7qbc/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-14barcellos.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2025,6 +2119,7 @@
       <itunes:episode>13</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/13browning?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/wz9avjjd6vbokhixoj3b8ueayj5q76h1odeiril2/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-13browning.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2042,6 +2137,7 @@
       <itunes:episode>12</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/12stevenson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/kf8r8q4s4huj7bwsybv6uq1nkmxntxzj8duor0r7/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-12stevenson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2076,6 +2172,7 @@
       <itunes:episode>19</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/19oaks?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/dy2g13qm4wk8xxjnqqfnlg0tz4uruiejryr2pxql/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-19oaks.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2092,6 +2189,7 @@
       <itunes:season>202510</itunes:season>
       <itunes:episode>100</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/10/saturday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-10-saturday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2109,6 +2207,7 @@
       <itunes:episode>57</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/57nelson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/u1w3kqlwz31momabuqno4frbltlso5i31qaflvfd/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-57nelson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2126,6 +2225,7 @@
       <itunes:episode>56</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/56tai?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/qlvicmn5tvpmnudy3u9nlml4bnf3i1dv3x30n8jn/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-56tai.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2143,6 +2243,7 @@
       <itunes:episode>55</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/55kearon?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/lg09o6xjnb5qanmsk2la4bgh8um7eqs92rooa77i/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-55kearon.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2160,6 +2261,7 @@
       <itunes:episode>54</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/54kim?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/e66eanzrhl528vai04s8luals697lobn28zq9vr0/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-54kim.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2177,6 +2279,7 @@
       <itunes:episode>53</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/53whiting?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/4dl9bby9djw33bw4ea92t9a4u9kijytswtcg9q2w/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-53whiting.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2194,6 +2297,7 @@
       <itunes:episode>52</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/52strong?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/54a7grdozx9c8z5sp04epoc3y07lnp2tjzrzsc7r/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-52strong.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2211,6 +2315,7 @@
       <itunes:episode>51</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/51soares?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/q8yqfdmoe2epq15x326lmc8c0wj7giolq7a7f947/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-51soares.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2227,6 +2332,7 @@
       <itunes:season>202504</itunes:season>
       <itunes:episode>500</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/sunday-afternoon-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-afternoon-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2261,6 +2367,7 @@
       <itunes:episode>46</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/46mccune?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/jumo1gy642gxzl6fyrgtqn4vngo19376htpm7thg/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-morning-session-46mccune.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2278,6 +2385,7 @@
       <itunes:episode>45</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/45gong?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/fd9h4wcfs149ekculymu7gii04dc71xi9ldm1km4/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-morning-session-45gong.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2295,6 +2403,7 @@
       <itunes:episode>44</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/44causse?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/gc59y5pduaw04y6v2vggw3o7tcrgus03w6up4qy3/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-morning-session-44causse.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2312,6 +2421,7 @@
       <itunes:episode>43</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/43runia?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/m0mm7u3r4by9ws8y7wo8t1adl4ufn91alkqw954n/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-morning-session-43runia.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2329,6 +2439,7 @@
       <itunes:episode>42</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/42shumway?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/u5mod7iu5g3mhouoos0nsjkixg6pcca48p3om9ag/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-morning-session-42shumway.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2362,6 +2473,7 @@
       <itunes:season>202504</itunes:season>
       <itunes:episode>400</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/sunday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-sunday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2379,6 +2491,7 @@
       <itunes:episode>35</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/35christofferson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/xrr8vcmq8qf4ol6op0c43rn4yv83niak62p3mght/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-evening-session-35christofferson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2396,6 +2509,7 @@
       <itunes:episode>34</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/34vargas?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/cll6y3ps5rrpb888wjxfejtowgh6787fnwv0ofw4/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-evening-session-34vargas.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2413,6 +2527,7 @@
       <itunes:episode>33</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/33rasband?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/77wdfe8ef7xjbmk80imphj7jyf6sjvcjs2jtw47z/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-evening-session-33rasband.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2447,6 +2562,7 @@
       <itunes:episode>31</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/31stevenson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/blso7y9k8irap1we60euz76vo6jx8ydahupxyo7p/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-evening-session-31stevenson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2463,6 +2579,7 @@
       <itunes:season>202504</itunes:season>
       <itunes:episode>300</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/saturday-evening-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-evening-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2480,6 +2597,7 @@
       <itunes:episode>27</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/27uchtdorf?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/ekgsx47zm13sfldxef3gudm406t851mgb0jyduvq/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-27uchtdorf.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2497,6 +2615,7 @@
       <itunes:episode>26</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/26boom?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/rhwrrcsy0v5o1t6vkh01rqvjn3gbggvlt9ncewxb/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-26boom.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2514,6 +2633,7 @@
       <itunes:episode>25</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/25renlund?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/wwzr6zox9kb52iy1unjnom4azano7fj2s22yot1h/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-25renlund.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2531,6 +2651,7 @@
       <itunes:episode>24</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/24roman?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/0sjzn98oa01drzfqig9ds8ir3jwxniqjgace2cts/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-24roman.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2548,6 +2669,7 @@
       <itunes:episode>23</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/23palmer?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/u6u6gv1mk6txh50y1k70a5lkqi3i2u4z6rsfxt8i/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-23palmer.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2565,6 +2687,7 @@
       <itunes:episode>22</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/22lund?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/vs5ag981osh1xzsx89zzuilr5di626iv891bt3nr/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-22lund.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2582,6 +2705,7 @@
       <itunes:episode>21</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/21andersen?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/0w9rz0ptw4qduvw5y1hg5pvrgofwpjjb2ax7uohm/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-21andersen.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2598,6 +2722,7 @@
       <itunes:season>202504</itunes:season>
       <itunes:episode>200</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/saturday-afternoon-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-afternoon-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2615,6 +2740,7 @@
       <itunes:episode>18</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/18eyring?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/9dscua986sb9t2w3nxqrixhywfp0i3c08xg5icmz/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-morning-session-18eyring.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2632,6 +2758,7 @@
       <itunes:episode>17</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/17gimenez?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/vtvuabe81v0dpki5jwc0e1190oq1qv5f8bexo7m3/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-morning-session-17gimenez.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2649,6 +2776,7 @@
       <itunes:episode>16</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/16cook?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/zc38zzbopb061mo1tkoxxy687wuwly69gh3e43nn/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-morning-session-16cook.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2666,6 +2794,7 @@
       <itunes:episode>15</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/15rasband?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/bulm1n4ripp5t3mgjl06i7judu3pq5026a6rcz56/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-morning-session-15rasband.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2683,6 +2812,7 @@
       <itunes:episode>14</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/14johnson?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/oj63l5mrqyhm8750e16ihe6m0es9xuvpzjlt676a/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-morning-session-14johnson.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2700,6 +2830,7 @@
       <itunes:episode>13</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/13holland?lang=spa</link>
       <itunes:image href="https://www.churchofjesuschrist.org/imgs/e6v6f8eosyr3myvwoxy5hre4yro0kicjyv60o9bf/full/!1400%2C1400/0/default.jpg"/>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-morning-session-13holland.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
 
     <item>
@@ -2750,6 +2881,7 @@
       <itunes:season>202504</itunes:season>
       <itunes:episode>100</itunes:episode>
       <link>https://www.churchofjesuschrist.org/study/general-conference/2025/04/saturday-morning-session?lang=spa</link>
+      <podcast:transcript url="https://nanoDBA.github.io/gc_podcast/transcripts/es/gc-2025-4-saturday-morning-session-full.vtt" type="text/vtt" language="es" rel="captions"/>
     </item>
   </channel>
 </rss>

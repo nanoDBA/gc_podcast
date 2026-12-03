@@ -36,10 +36,30 @@ Works with Apple Podcasts, Overcast, Pocket Casts, Castro, and any RSS reader.
 - **Full Sessions**: Complete session recordings (about 1½–2 hours) with all talks and music
 - **Individual Talks**: Each speaker's talk separately (about 7–17 min)
 - **Per-Episode Artwork**: Speaker portraits appear next to each talk in supported podcast clients (`<itunes:image>` per item)
+- **Episode Transcripts**: Official timed WebVTT captions in English, Spanish, and Portuguese where captions are available for the episode's recording
 - **Conference Channel Art**: Channel artwork for each conference and language, chosen by the maintainer (see [CHANNEL_ART.md](CHANNEL_ART.md))
 - **Podcasting 2.0 compliant**: Stable `<podcast:guid>` derived from the feed URL so clients can track you across URL changes
 - **Three Languages**: English, Spanish, Portuguese — each a separate feed with its own audio
-- **Recent Conferences**: The feed auto-updates as new conferences are published; default window is 2026+
+- **Recent Conferences**: The feeds update as episodes are published, covering the current and previous calendar years
+
+## Transcripts
+
+Open an episode's **Transcript** view in a player that supports the Podcasting 2.0 transcript tag. In Pocket Casts, the transcript can be read and searched during playback. Pocket Casts reserves automatic scrolling and highlighting for transcripts it generates itself. Podverse can use the timestamps in the feed's captions for auto-scroll. The Church link in the episode notes opens the original page. [Pocket Casts transcript support](https://support.pocketcasts.com/knowledge-base/episode-transcripts/) · [Podverse transcript player](https://github.com/podverse/podverse-rn/blob/develop/src/components/MediaPlayerCarouselTranscripts.tsx)
+
+Coverage varies by conference and language. Each feed links only to captions matched to its episode audio. Episodes without matching captions continue to play normally.
+
+### Refresh the caption backfill
+
+The WebVTT files live in `docs/transcripts/<en|es|pt>/`. The catalog at `docs/transcripts/index.json` records the audio URL and official Gospel Media source per episode. The RSS generator reads those files locally and adds a `<podcast:transcript type="text/vtt" …/>` tag for each match. The scheduled feed update needs no network access for this step.
+
+With the three current feeds generated in `docs/`, run the optional backfill from the repo root with Python 3.10 or later:
+
+```bash
+python scripts/backfill-transcripts.py
+npm run feed -- --all-languages --min-year 2025
+```
+
+Use the same minimum year as the scheduled publisher (UTC current year minus one). The backfill skips existing files for unchanged audio, matches episodes by title or the shared Gospel Media video path, and checks the caption language and recording duration. It combines the official caption segments when needed. Review its coverage summary and commit the catalog, WebVTT files, and regenerated RSS together. Treat the caption text as Church media, separate from the project's MIT-licensed code. [Church Media Library use and sharing](https://www.churchofjesuschrist.org/tools/help/frequently-asked-questions-about-gospel-media?lang=eng)
 
 ## Setup Your Own Feed
 
@@ -156,7 +176,8 @@ gc_podcast/
 │   ├── audio.xml           # English feed
 │   ├── audio-es.xml        # Spanish feed
 │   ├── audio-pt.xml        # Portuguese feed
-│   └── index.html          # Landing page (generate-index.ts)
+│   ├── index.html          # Landing page (generate-index.ts)
+│   └── transcripts/        # WebVTT files and matching-audio catalog
 ├── tests/                  # vitest unit + integration tests
 ├── SPEC.md                 # Authoritative data-format & stability spec
 └── .github/workflows/
@@ -255,4 +276,4 @@ MIT
 
 ## Disclaimer
 
-Unofficial project. This repository hosts code that generates podcast-friendly RSS feeds pointing at audio hosted by The Church of Jesus Christ of Latter-day Saints. Audio and imagery remain the property of their rightful owners; all URLs in the generated feeds hotlink back to `churchofjesuschrist.org` and/or CDNs.
+Unofficial project. The feeds link to audio hosted by The Church of Jesus Christ of Latter-day Saints. The repository also includes official Gospel Media captions for supported episodes. Audio, imagery, and captions remain the property of their respective rights holders.
